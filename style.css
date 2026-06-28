@@ -1,0 +1,152 @@
+/* =========================
+   Base Setup
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+
+    /* 🌈 Animated Gradient Background */
+    background: linear-gradient(-45deg,#6366f1,#06b6d4,#22c55e,#f97316,#ec4899);
+    background-size: 400% 400%;
+    animation: gradientBG 12s ease infinite;
+}
+
+@keyframes gradientBG{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* =========================
+   Container
+========================= */
+
+.container{
+    width:100%;
+    max-width:700px;
+}
+
+/* =========================
+   Header
+========================= */
+
+header{
+    text-align:center;
+    margin-bottom:20px;
+    color:#fff;
+}
+
+header h1{
+    font-size:2.2rem;
+    font-weight:700;
+}
+
+header p{
+    opacity:0.9;
+}
+
+/* =========================
+   Card (Glassmorphism)
+========================= */
+
+.card{
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 20px 50px rgba(0,0,0,0.25);
+    animation: fadeIn 0.6s ease;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* =========================
+   Inputs
+========================= */
+
+.form{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    margin-bottom:15px;
+}
+
+input{
+    padding:12px;
+    border-radius:12px;
+    border:none;
+    outline:none;
+    font-size:14px;
+}
+
+/* =========================
+   Button
+========================= */
+
+button{
+    padding:12px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    font-weight:700;
+    background:linear-gradient(135deg,#111827,#1f2937);
+    color:#fff;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* =========================
+   Preview Box
+========================= */
+
+.preview{
+    height:220px;
+    border-radius:16px;
+    margin:15px 0;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    /* Gradient Preview Background */
+    background: linear-gradient(135deg,#4f46e5,#06b6d4);
+    color:#fff;
+
+    box-shadow:0 15px 30px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+.preview h2{
+    font-size:28px;
+    margin-bottom:8px;
+}
+
+.preview p{
+    opacity:0.9;
+}
